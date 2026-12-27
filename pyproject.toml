@@ -1,0 +1,27 @@
+[project]
+name = "kpt-search-engine"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "UlwanLuthfi", email = "ulwanxluthfi@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.1.2",
+    "plotly>=7.3.0",
+    "pymupdf>=2.3",
+    "redis>=8.2.1",
+    "streamlit>=1.69.0",
+]
+
+[project.scripts]
+kpt-search-engine = "kpt_search_engine:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

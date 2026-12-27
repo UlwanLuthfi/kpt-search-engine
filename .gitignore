@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Manual
+.venv/
+__pycache__/
+*.pyc
+documents/*.txt
+documents/*.pdf
+!documents/.gitkeep
+.env
+evidence/
