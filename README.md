@@ -28,7 +28,6 @@ Aplikasi web mesin pencari kata kunci di banyak file `.txt` dan `.pdf` yang dibu
 
 ![Diagram Arsitektur Sistem](evidence/screenshots/14_architecture_diagram.png)
 
-*Catatan: Pastikan file gambar `14_architecture_diagram.png` tersedia pada path `evidence/screenshots/14_architecture_diagram.png` (atau sesuaikan path-nya jika diletakkan di root repo/folder `docs/`).*
 
 ```mermaid
 flowchart LR
